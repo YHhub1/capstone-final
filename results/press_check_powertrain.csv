@@ -1,0 +1,6 @@
+month,item,compared,reported,ir_file,diff,source
+2023-01,그랜저 신형(GN7) 내연,raw: Grandeur (GN7),5407,5407,0,"https://www.autoview.co.kr/ko-kr/articles/79081 (신형 내연 5,407·하이브리드 3,711, 구형 13대)"
+2023-01,그랜저 신형(GN7) 하이브리드,raw: Grandeur (GN7 HEV),3711,3711,0,동일
+2023-01,그랜저 구형(IG) 합계,raw: Grandeur (IG) + Grandeur (IG HEV),13,13,0,동일
+2026-05,쏘나타 일반(택시 제외) → Sonata-ICE,panel: Sonata-ICE,2241,2241,0,"https://v.daum.net/v/z2GM7wwaS8 (일반 2,241·하이브리드 664·택시 1,213대)"
+2026-05,쏘나타 하이브리드 → Sonata-HEV,panel: Sonata-HEV,664,664,0,동일

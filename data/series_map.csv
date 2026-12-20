@@ -1,0 +1,85 @@
+raw_name,category,nameplate,powertrain,series
+Accent (RB),PC,Accent,ICE,Accent-ICE
+Aslan,PC,Aslan,ICE,Aslan-ICE
+Avante (CN7 HEV),PC,Avante,HEV,Avante-HEV
+Avante (CN8 HEV),PC,Avante,HEV,Avante-HEV
+Avante (AD),PC,Avante,ICE,Avante-ICE
+Avante (CN7 N),PC,Avante,ICE,Avante-ICE
+Avante (CN7),PC,Avante,ICE,Avante-ICE
+Avante (CN8),PC,Avante,ICE,Avante-ICE
+Casper (AX EV),RV,Casper,EV,Casper-EV
+Casper (AX),RV,Casper,ICE,Casper-ICE
+G70,PC,G70,ICE,G70-ICE
+G70 (IK),PC,G70,ICE,G70-ICE
+G70 S/B (IK S/B),PC,G70,ICE,G70-ICE
+G80 (RG3 EV),PC,G80,EV,G80-EV
+G80,PC,G80,ICE,G80-ICE
+G80 (RG3),PC,G80,ICE,G80-ICE
+EQ900,PC,G90,ICE,G90-ICE
+Equus (VI),PC,G90,ICE,G90-ICE
+G90,PC,G90,ICE,G90-ICE
+G90 (HI),PC,G90,ICE,G90-ICE
+G90 (RS4),PC,G90,ICE,G90-ICE
+GV60 (JW EV),RV,GV60,EV,GV60-EV
+GV60 (JW),RV,GV60,EV,GV60-EV
+GV70 (JK EV),RV,GV70,EV,GV70-EV
+GV70 (JK),RV,GV70,ICE,GV70-ICE
+GV80 (JX),RV,GV80,ICE,GV80-ICE
+GV80 Coupe (JX Coupe),RV,GV80,ICE,GV80-ICE
+Coupe (BK),PC,GenesisCoupe,ICE,GenesisCoupe-ICE
+Grandeur (GN7 HEV),PC,Grandeur,HEV,Grandeur-HEV
+Grandeur (HEV),PC,Grandeur,HEV,Grandeur-HEV
+Grandeur (IG HEV),PC,Grandeur,HEV,Grandeur-HEV
+Grandeur (GN7),PC,Grandeur,ICE,Grandeur-ICE
+Grandeur (HG),PC,Grandeur,ICE,Grandeur-ICE
+Grandeur (IG),PC,Grandeur,ICE,Grandeur-ICE
+IONIQ (AE EV),PC,IONIQ,EV,IONIQ-EV
+IONIQ (AE HEV),PC,IONIQ,HEV,IONIQ-HEV
+IONIQ (AE PHEV),PC,IONIQ,HEV,IONIQ-HEV
+IONIQ 5 (NE),RV,IONIQ5,EV,IONIQ5-EV
+IONIQ 5 N (NE N),RV,IONIQ5,EV,IONIQ5-EV
+IONIQ 6 (CE),PC,IONIQ6,EV,IONIQ6-EV
+IONIQ 6 N (CE N),PC,IONIQ6,EV,IONIQ6-EV
+IONIQ 9 (ME EV),RV,IONIQ9,EV,IONIQ9-EV
+Kona (EV),RV,Kona,EV,Kona-EV
+Kona (OS EV),RV,Kona,EV,Kona-EV
+Kona (SX2 EV),RV,Kona,EV,Kona-EV
+Kona (HEV),RV,Kona,HEV,Kona-HEV
+Kona (OS HEV),RV,Kona,HEV,Kona-HEV
+Kona (SX2 HEV),RV,Kona,HEV,Kona-HEV
+Kona,RV,Kona,ICE,Kona-ICE
+Kona (OS N),RV,Kona,ICE,Kona-ICE
+Kona (OS),RV,Kona,ICE,Kona-ICE
+Kona (SX2),RV,Kona,ICE,Kona-ICE
+NEXO (FE),RV,NEXO,EV,NEXO-EV
+NEXO (NH2),RV,NEXO,EV,NEXO-EV
+NEXO(FE),RV,NEXO,EV,NEXO-EV
+Palisade (LX3 HEV),RV,Palisade,HEV,Palisade-HEV
+Palisade (LX2),RV,Palisade,ICE,Palisade-ICE
+Palisade (LX3),RV,Palisade,ICE,Palisade-ICE
+Santa-Fe (MX5 HEV),RV,SantaFe,HEV,SantaFe-HEV
+Santa-Fe (TM HEV),RV,SantaFe,HEV,SantaFe-HEV
+SantaFe PHEV (MX5 PHEV),RV,SantaFe,HEV,SantaFe-HEV
+Santa-Fe (DM),RV,SantaFe,ICE,SantaFe-ICE
+Santa-Fe (Long),RV,SantaFe,ICE,SantaFe-ICE
+Santa-Fe (MX5),RV,SantaFe,ICE,SantaFe-ICE
+Santa-Fe (NC),RV,SantaFe,ICE,SantaFe-ICE
+Santa-Fe (TM),RV,SantaFe,ICE,SantaFe-ICE
+Sonata (DN8 HEV),PC,Sonata,HEV,Sonata-HEV
+Sonata (HEV),PC,Sonata,HEV,Sonata-HEV
+Sonata (PHEV),PC,Sonata,HEV,Sonata-HEV
+Sonata (DN8),PC,Sonata,ICE,Sonata-ICE
+Sonata (LF),PC,Sonata,ICE,Sonata-ICE
+Sonata (YF),PC,Sonata,ICE,Sonata-ICE
+Tucson (LMFC),RV,Tucson,EV,Tucson-EV
+Tucson (NX4 HEV),RV,Tucson,HEV,Tucson-HEV
+Tucson (NX4),RV,Tucson,ICE,Tucson-ICE
+Tucson (TL),RV,Tucson,ICE,Tucson-ICE
+Veloster (FS),PC,Veloster,ICE,Veloster-ICE
+Veloster (JS N),PC,Veloster,ICE,Veloster-ICE
+Veloster (JS),PC,Veloster,ICE,Veloster-ICE
+Venue,RV,Venue,ICE,Venue-ICE
+Venue (QX),RV,Venue,ICE,Venue-ICE
+i30 (GD),PC,i30,ICE,i30-ICE
+i30 (PD),PC,i30,ICE,i30-ICE
+i40 (VF),PC,i40,ICE,i40-ICE
